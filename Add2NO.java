@@ -11,7 +11,8 @@ public class Add2NO {
         int a = scanner.nextInt();
         System.out.print("Enter the second number: ");
         int b = scanner.nextInt();
-        System.out.println("Sum of two numbers is: " + add(a, b));
+        System.out.println("Difference of two numbers is: " + subtract(a, b));
+        
         scanner.close();
     }
 
